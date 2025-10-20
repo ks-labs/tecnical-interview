@@ -69,7 +69,45 @@ Cada regra deve ser validada no **backend** e possuir **teste automatizado**.
 
 ## Testes
 
-- Deve ser possível executar com um único comando:
+- Utilize banco de dados em **memória** ou **database separado** para testes, garantindo que o comando `npm run test` possa ser executado várias vezes sem falhas.
+- Seeds de teste devem ser carregadas automaticamente antes dos testes.
+- A cobertura mínima esperada é de testes para a **regra de negócio** implementada.
+- Testes de integração são opcionais, mas contam como diferencial.
 
-  ```bash
-  npm run test
+## Diferenciais
+
+- Testes unitários e de integração completos.
+- Tratamento de erros robusto no backend e feedback adequado no frontend.
+- Uso de Git Flow com commits semânticos.
+- Deploy funcional da aplicação.
+- Validação de dados no frontend e backend.
+- Dockerfile funcional para ambiente de produção.
+
+## Entrega
+
+1. Faça um **fork** deste repositório.
+2. Crie uma nova branch com o seu nome:
+   `git checkout -b nome-sobrenome`
+3. Realize o desenvolvimento conforme o desafio.
+4. Garanta que o projeto rode corretamente com:
+
+   ```bash
+   npm install
+   npm run dev
+6. Garanta que os testes executem corretamente com:
+
+   ```bash
+   npm run test
+   ```
+
+## Prazo
+
+- O prazo sugerido é de 3 a 5 dias para conclusão.
+
+### Observações
+
+- Foque em qualidade e clareza do código.
+
+- Organização, boas práticas e padronização são mais importantes que quantidade de features.
+
+- O código deve demonstrar sua capacidade de estruturar e raciocinar sobre um projeto fullstack, independente do nível de profundidade da implementação.
